@@ -6,6 +6,11 @@ These are official entry points, not inventory or durable rate/benefit claims. F
 
 - [Chase Travel](https://www.chase.com/travel)
 - [The Edit](https://www.chase.com/travel/the-edit)
+- [Sapphire Reserve credit terms](https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve)
+
+## Find hotels in The Edit
+
+Use [AwardHack’s Honolulu Edit list](https://awardhack.com/hotels/in/united-states/honolulu/the-edit) or its corresponding destination page to discover properties. For potential overlap with the Select Hotels credit, search [AwardHelper’s stacking list](https://www.awardhelper.com/csr-hotels). Confirm the exact property and rate in Chase Travel for the requested dates. Before counting a stack, check both credits’ current Chase terms, including the qualifying payment and booking window. Treat third-party rates as estimates and label eligibility or availability unverified when Chase Travel access is blocked.
 
 ## Search steps and restrictions to verify
 

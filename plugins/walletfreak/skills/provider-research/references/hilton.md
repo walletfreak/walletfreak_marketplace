@@ -6,6 +6,7 @@ These are official entry points, not inventory or durable rate/benefit claims. F
 
 - [Hilton booking](https://www.hilton.com/)
 - [Hilton Honors](https://www.hilton.com/en/hilton-honors/)
+- [Hilton Resort Credit Eligible Hotels](https://www.hilton.com/en/p/hilton-honors/resort-credit-eligible-hotels/)
 
 ## Search steps and restrictions to verify
 
@@ -15,6 +16,8 @@ These are official entry points, not inventory or durable rate/benefit claims. F
 4. Open the selected rate/fare terms before any checkout. Record the shared result fields in this skill, exact search parameters and observation time. If login is needed, let the user handle it. If blocked, use clearly labeled manually supplied results.
 
 For every room compare the same dates, number of rooms, adults/children, bed type, meals, cancellation deadline and payment timing. Show total stay cost and mandatory charges payable at the property, even when excluded from the initial displayed total.
+
+For an Aspire resort-credit search, open Hilton’s eligibility list first and use the brand and regional sections to find properties at the destination. Count a property listed in both sections once and use the linked hotel pages to confirm any ambiguous locations.
 
 For Hilton Aspire or Surpass, use the host-discovered `card-travel-benefits` skill in optional WalletFreak Credit Cards. Distinguish resort-only versus broader Hilton credits, issued certificates versus spend-triggered rewards, exact status, direct versus portal charges and eligible payment cards. Supply the specific property/rate and full quoted stay total; do not assume a card headline applies to this stay.
 
